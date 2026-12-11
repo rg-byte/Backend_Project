@@ -1,4 +1,4 @@
-# WayGood Backend — Review Notes
+# Backend — Review Notes
 
 Setup, credentials, and endpoint documentation for reviewing:
 
